@@ -100,18 +100,6 @@ export const eventTypes: EventType[] = [
     },
   },
   {
-    id: 'introductory-course',
-    name: { en: 'Introductory Course: a three-part course', de: 'Einführung in KI-Sicherheit: ein dreiteiliger Kurs' },
-    info: {
-      en: 'Tuesdays 18:00 | Wilhelmstr. 22, room 106 | in German',
-      de: 'Dienstags 18:00 | Wilhelmstr. 22, Raum 106 | auf Deutsch',
-    },
-    description: {
-      en: 'Over the course of three weeks we will learn the fundamentals of: how an AI works – what happens during your interaction with it – what it can and can’t do – in which ways it carries risks – what we can do about them. No technical background required!',
-      de: 'In drei aufeinanderfolgenden Wochen besprechen wir die Basics von: Wie funktioniert KI – was passiert bei deiner Anfrage – was können KIs und was nicht – welche Risiken bergen sie – was können wir dagegen tun. Kein technisches Vorwissen erforderlich!',
-    },
-  },
-  {
     id: 'ai-governance',
     name: { en: 'Weekly AI Governance Group', de: 'Wöchentliche Governance-Lesegruppe' },
     info: {
@@ -121,6 +109,18 @@ export const eventTypes: EventType[] = [
     description: {
       en: 'Join us as we grab dinner and check out different proposals on how to govern AI – the position of middle powers – international treaties – legal challenges and so on. No previous knowledge required. The reading list is not set in stone – tell us what you would like to learn about!',
       de: 'Komm dazu, wenn wir bei einem Abendessen in KI-Governance eintauchen. Wir besprechen Regulierungsansätze, die Stellung der Mittelmächte, internationale Verträge, rechtliche Herausforderungen und so weiter. Keine Vorkenntnisse erforderlich.',
+    },
+  },
+  {
+    id: 'introductory-course',
+    name: { en: 'Introductory Course: a three-part course', de: 'Einführung in KI-Sicherheit: ein dreiteiliger Kurs' },
+    info: {
+      en: 'Tuesdays 18:00 | Wilhelmstr. 22, room 106 | in German',
+      de: 'Dienstags 18:00 | Wilhelmstr. 22, Raum 106 | auf Deutsch',
+    },
+    description: {
+      en: 'Over the course of three weeks we will learn the fundamentals of: how an AI works – what happens during your interaction with it – what it can and can’t do – in which ways it carries risks – what we can do about them. No technical background required!',
+      de: 'In drei aufeinanderfolgenden Wochen besprechen wir die Basics von: Wie funktioniert KI – was passiert bei deiner Anfrage – was können KIs und was nicht – welche Risiken bergen sie – was können wir dagegen tun. Kein technisches Vorwissen erforderlich!',
     },
   },
   {
